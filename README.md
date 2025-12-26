@@ -1,6 +1,6 @@
 # Static Landslide Susceptibility Mapping
 
-This repository contains the complete implementation of **Model-1: Static Landslide Susceptibility Mapping**, developed as part of a capstone research project.
+This repository contains the complete implementation of **Model-1: Static Landslide Susceptibility Mapping**
 
 ## Overview
 The model identifies spatially inherent landslide susceptibility using static terrain, vegetation, and long-term rainfall features. Temporal triggering and early warning are handled separately in Model-2.
