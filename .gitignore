@@ -1,0 +1,25 @@
+# Data
+*.tif
+*.csv
+*.npy
+*.json
+.shp
+.dbf
+.prj
+.qmd
+.shx
+.png
+
+# # Large outputs
+# data_raw/
+# data_features/
+# data_processed/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+.env
+.venv
+lsm/

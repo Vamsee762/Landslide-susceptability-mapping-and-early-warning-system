@@ -1,0 +1,9 @@
+Index | Feature
+1     | Elevation
+2     | Slope
+3     | Aspect
+4     | Profile Curvature
+5     | Plan Curvature
+6     | NDVI
+7     | Rainfall
+8     | Label
