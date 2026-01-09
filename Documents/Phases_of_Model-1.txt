@@ -1,0 +1,7 @@
+PHASE-A: COLLECTION - download raw data 
+PHASE-B: SPATIAL NORMALIZATION 
+	1. Reproject everything to one CRS 
+	2. Clip to boundary 
+PHASE-C: FEATURE ENGINEERING - slope, NDVI, curvature, etc. 
+PHASE-D: GRID ALIGNMENT - resample all rasters to target resolution 
+PHASE-E: MODELING - sampling, training, validation

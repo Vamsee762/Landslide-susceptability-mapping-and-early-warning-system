@@ -1,0 +1,121 @@
+LANDSLIDE_DETECTION
+│
+├── .dist
+│
+├── data
+│   ├── boundary_kodagu_utm43.cpg
+│   ├── boundary_kodagu_utm43.dbf
+│   ├── boundary_kodagu_utm43.prj
+│   ├── boundary_kodagu_utm43.qmd
+│   ├── boundary_kodagu_utm43.shp
+│   ├── boundary_kodagu_utm43.shx
+│   ├── chirps_climatology_utm43_clip.tif
+│   ├── dem_aw3d30_utm43_clip.tif
+│   └── sentinel2_median_utm43_clip.tif
+│
+├── data_features
+│   ├── climate
+│   │   ├── rainfall_mean_utm43_res30.tif
+│   │   ├── rainfall_mean_utm43_res30.tif.aux.xml
+│   │   ├── rainfall_mean_utm43.tif
+│   │   └── rainfall_mean_utm43.tif.aux.xml
+│   │
+│   ├── terrain
+│   │   ├── aspect_utm43.tif
+│   │   ├── aspect_utm43.tif.aux.xml
+│   │   ├── elevation_utm43.tif
+│   │   ├── elevation_utm43.tif.aux.xml
+│   │   ├── plan_curvature_utm43.tfw
+│   │   ├── plan_curvature_utm43.tif
+│   │   ├── plan_curvature_utm43.tif.aux.xml
+│   │   ├── profile_curvature_utm43.tfw
+│   │   ├── profile_curvature_utm43.tif
+│   │   ├── profile_curvature_utm43.tif.aux.xml
+│   │   ├── slope_deg_utm43.tif
+│   │   └── slope_deg_utm43.tif.aux.xml
+│   │
+│   └── vegetation
+│       ├── ndvi_utm43_res30.tif
+│       ├── ndvi_utm43_res30.tif.aux.xml
+│       └── ndvi_utm43.tif
+│
+├── data_processed
+│   ├── labels
+│   │   ├── landslide_label_utm43.tif
+│   │   ├── stacks.vrt
+│   │   ├── susceptibility_log_view.tif
+│   │   └── susceptibility_probability_masked.tif
+│   │
+│   ├── data_raw
+│   │   ├── boundary_kodagu_utm43.cpg
+│   │   ├── boundary_kodagu_utm43.dbf
+│   │   ├── boundary_kodagu_utm43.prj
+│   │   ├── boundary_kodagu_utm43.qmd
+│   │   ├── boundary_kodagu_utm43.shp
+│   │   ├── boundary_kodagu_utm43.shx
+│   │   ├── chirps_climatology_raw.tif
+│   │   ├── dem_aw3d30_raw.tif
+│   │   └── sentinel2_median_raw.tif
+│   │
+│   ├── Documents
+│   │
+│   ├── labels
+│   │   ├── landslides_kodagu.cpg
+│   │   ├── landslides_kodagu.dbf
+│   │   ├── landslides_kodagu.prj
+│   │   ├── landslides_kodagu.sbn
+│   │   ├── landslides_kodagu.sbx
+│   │   ├── landslides_kodagu.shp
+│   │   └── landslides_kodagu.shx
+│   │
+│   ├── materials
+│   │   └── feature_order.txt
+│   │
+│   ├── maps.qgz
+│   ├── PhaseA.docx
+│   ├── PhaseB.docx
+│   ├── PhaseC.docx
+│   ├── PhaseD.docx
+│   ├── PhaseE.docx
+│   ├── Phases_of_Model-1.txt
+│   ├── Reprojected_QGIS_File.qgz
+│   └── Results.docx
+│
+├── phase_d
+│   ├── final_samples_full.csv
+│   ├── samples_full.csv
+│   ├── samples_train.csv
+│   ├── samples_validation.csv
+│   ├── step1_verify.py
+│   ├── step3_extract_samples.py
+│   └── step4_spatial_split.py
+│
+├── phase_e
+│   ├── feature_importance_combined.csv
+│   ├── feature_importance_gain.csv
+│   ├── shap_local_examples_example_1.png
+│   ├── shap_local_examples_example_2.png
+│   ├── shap_local_examples_example_3.png
+│   ├── shap_local_examples_example_4.png
+│   ├── shap_local_examples_example_5.png
+│   ├── shap_local_examples_example_6.png
+│   ├── shap_local_examples_example_7.png
+│   ├── shap_local_examples_example_8.png
+│   ├── shap_local_examples_example_9.png
+│   ├── shap_local_examples_example_10.png
+│   ├── shap_summary_bar.png
+│   ├── shap_summary_beeswarm.png
+│   ├── shap_values.npy
+│   ├── step_e1_train_model.py
+│   ├── step_e2_evaluate_model.py
+│   ├── step_e3_probability_map.py
+│   ├── step_e4_classify_susceptibility.py
+│   ├── step_e5_shap_explainability.py
+│   ├── susceptibility_classified_utm43.tif
+│   ├── susceptibility_probability_utm43.tif
+│   └── xgb_static_model.json
+│
+├── .gitignore
+├── QGIS RUN
+├── README.md
+└── requirements.txt
