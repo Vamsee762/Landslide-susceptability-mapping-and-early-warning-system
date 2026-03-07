@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kodagu Landslide Early Warning System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Kodagu Landslide Early Warning System</h2>
+  
+  <div id="search-bar">
+    <input id="lat-input" type="number" step="0.0001" placeholder="Latitude (e.g., 12.42)">
+    <input id="lon-input" type="number" step="0.0001" placeholder="Longitude (e.g., 75.74)">
+    <button id="search-btn">Search</button>
+  </div>
+
+  <canvas id="map"></canvas>
+
+  <div id="info-panel">
+    <h3>About Kodagu (Coorg)</h3>
+    <p>
+      Kodagu is a hilly district in Karnataka, known as the "Scotland of India".
+      It lies in the Western Ghats, with elevations ranging from 900m to 1750m.
+      Heavy monsoon rainfall makes it prone to landslides.
+    </p>
+    <p id="click-instruction">
+      👆 Click on the map or use the search bar to get real-time landslide risk
+    </p>
+    <div id="prediction-result"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@turf/turf@6/turf.min.js"></script>
+  <script src="map.js"></script>
+</body>
+</html>
